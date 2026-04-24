@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nov2pic - 小说转漫画</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0d1117;
+            color: #c9d1d9;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background: #161b22;
+            border-bottom: 1px solid #30363d;
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        header h1 { font-size: 20px; font-weight: 600; }
+        header a { color: #58a6ff; text-decoration: none; }
+        header a:hover { text-decoration: underline; }
+        .pdf-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+        iframe {
+            width: 100%;
+            max-width: 1200px;
+            height: calc(100vh - 64px);
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            background: #fff;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>nov2pic</h1>
+        <span style="color:#8b949e">|</span>
+        <a href="example.md">查看 Markdown 源文件</a>
+        <span style="color:#8b949e">|</span>
+        <a href="https://github.com/SakuyaInazaki/nov2pic">GitHub 仓库</a>
+    </header>
+    <div class="pdf-container">
+        <iframe src="result.pdf" title="nov2pic 生成的漫画 PDF"></iframe>
+    </div>
+</body>
+</html>
